@@ -1,0 +1,4 @@
+menuconfig LEPTON
+    bool "Puppetry interactive testing library"
+    depends on SPI && I2C
+

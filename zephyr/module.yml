@@ -1,0 +1,8 @@
+name: lepton_sdk
+build:
+  cmake: zephyr/
+  settings:
+    kconfig:    zephyr/Kconfig
+    dts_root:   zephyr/
+
+

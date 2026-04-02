@@ -1,0 +1,21 @@
+
+description: FLIR Lepton 3.5 Thermal Camera
+
+compatible: "flir,lepton35"
+
+include: spi-device.yaml
+
+properties:
+  reg:
+    type: array
+    description: SPI chip select line
+    required: true
+
+  spi-max-frequency:
+    type: int
+    default: 20000000
+
+  control:
+    type: phandle
+    description: link to the flir,lepton-control35 compatible node 
+    required: true

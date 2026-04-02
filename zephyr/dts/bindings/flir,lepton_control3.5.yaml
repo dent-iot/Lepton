@@ -1,0 +1,18 @@
+description: FLIR Lepton 3.5 Thermal Camera Control side
+
+compatible: "flir,lepton-control35"
+
+include: i2c-device.yaml
+
+properties:
+
+  reset-gpios:
+    type: phandle-array
+    description: signal to reset the lepton
+    required: true
+
+  power-gpios:
+    type: phandle-array
+    description: pin to enable the power. It is actually a power down pin, so make it active low.
+    required: true
+
